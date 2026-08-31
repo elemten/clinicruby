@@ -1,0 +1,6 @@
+{
+  "name": "عيادات تاليا للتجميل - Talia Clinics",
+  "description": "الموقع الرسمي لعيادات تاليا للجلدية والتجميل، الليزر، وتجميل الأسنان مع حجز مواعيد فوري واستشارات بشرة ذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

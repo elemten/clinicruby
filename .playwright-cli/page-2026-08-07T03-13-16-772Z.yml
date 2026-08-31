@@ -1,0 +1,705 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: عرض فاخر
+        - generic [ref=e9]: خصم 35% على جلسات الفيلر وشد الوجه وتقنية مورفيوس 8
+      - generic [ref=e10]:
+        - link "0112345678" [ref=e11] [cursor=pointer]:
+          - /url: tel:0112345678
+        - button "English" [ref=e15]
+    - generic [ref=e21]:
+      - generic [ref=e22] [cursor=pointer]:
+        - generic [ref=e23]: W
+        - generic [ref=e25]:
+          - text: WOLY
+          - generic [ref=e26]: TALIA CLINIC
+      - navigation [ref=e27]:
+        - button "الرئيسية" [ref=e28]
+        - button "خدماتنا" [ref=e29]
+        - button "عن العيادة" [ref=e30]
+        - button "العلاجات" [ref=e31]
+        - button "العروض" [ref=e32]
+        - button "الأطباء" [ref=e33]
+        - button "قبل وبعد" [ref=e34]
+        - button "الفروع" [ref=e35]
+      - generic [ref=e36]:
+        - button "بحث" [ref=e37]
+        - button "حجوزاتي" [ref=e41]:
+          - generic [ref=e45]: حجوزاتي/0
+        - button "احجزي الآن" [ref=e46]
+  - main [ref=e50]:
+    - generic [ref=e51]:
+      - img "FACELIFT TREATMENT" [ref=e53]
+      - button "Previous Slide" [ref=e55]
+      - button "Next Slide" [ref=e58]
+      - generic [ref=e62]:
+        - generic [ref=e63]: التجميل والجلدية الفاخرة
+        - heading "علاجات شد الوجه ونضارة البشرة" [level=1] [ref=e64]
+        - paragraph [ref=e65]: نقدم لكِ أحدث تقنيات شد الوجه وتجديد شباب البشرة بدون جراحة، باستخدام أرقى الأجهزة المعتمدة عالمياً بأيدي استشاريين متخصصين في التجميل والجلدية.
+        - button "احجزي موعدك" [ref=e67]
+      - generic [ref=e71]:
+        - button "Go to slide 1" [ref=e72]
+        - button "Go to slide 2" [ref=e74]
+        - button "Go to slide 3" [ref=e76]
+    - generic [ref=e79]:
+      - heading "أبـرز تـخـصـصـاتـنـا" [level=2] [ref=e80]
+      - paragraph [ref=e81]: نقدم مجموعة متكاملة من أرقى العلاجات التجميلية والجلدية لنحت القوام وتجديد شباب البشرة بعناية فائقة
+      - generic [ref=e83]:
+        - generic [ref=e85] [cursor=pointer]:
+          - heading "علاجات وقوام الصدر" [level=3] [ref=e94]
+          - paragraph [ref=e95]: تقنيات متطورة للعناية بشرة القوام والشد وتنسيق المظهر الطبيعي بأحدث الأجهزة والحلول التجميلية اللطيفة.
+        - generic [ref=e97] [cursor=pointer]:
+          - heading "نحت القوام وتكسير الدهون" [level=3] [ref=e105]
+          - paragraph [ref=e106]: جلسات تكسير الدهون الموضعية ونحت الخصر بأحدث أجهزة الكرايو والكافيتيشن بدون ألم أو فترة نقاهة.
+        - generic [ref=e108] [cursor=pointer]:
+          - heading "جراحة التجميل والجلدية" [level=3] [ref=e114]
+          - paragraph [ref=e115]: عمليات تجميل الوجه والدقيقة بلمسات جراحين استشاريين لضمان الإطلالة الطبيعية الأجمل بأعلى معايير الأمان.
+    - generic [ref=e116]:
+      - img "Quote Banner Model Orchid" [ref=e118]
+      - generic [ref=e120]:
+        - paragraph [ref=e126]: "\"إن الجمال الطبيعي الحقيقي يكمن في إبراز ملامحك الخاصة بلمسات طبية دقيقة ومتقنة، تمنحك الثقة والنضارة دون تغيير هويتك.\""
+        - generic [ref=e127]: د. إيميليا ميلر - كبير الاستشاريين
+        - generic [ref=e129]:
+          - button "Quote 1" [ref=e130]
+          - button "Quote 2" [ref=e132]
+    - generic [ref=e136]:
+      - generic [ref=e137]:
+        - heading "عـيـادة الـتـجـمـيـل الـفـا خـرة" [level=2] [ref=e138]
+        - paragraph [ref=e139]: تأسست عيادات تاليا لتكون الصرح الأكثر ريادة في مجالات التجميل والجلدية والعناية بالبشرة والليزر في المملكة العربية السعودية.
+        - paragraph [ref=e140]: نحن ندمج بين أحدث الابتكارات الطبية العالمية المعتمدة من الهيئة العامة للغذاء والدواء SFDA، وبين الحفاوة والرعاية الشخصية الفائقة. يضم فريقنا نخبة من كبار الأطباء والاستشاريين السعوديين والدوائر الطبية المتخصصة لتقديم نتائج ساحرة تزيدك ثقة وتألقاً.
+        - button "احجزي استشارتك الطبية" [ref=e142] [cursor=pointer]
+      - generic [ref=e144]:
+        - img "Body Contouring Treatment" [ref=e145]
+        - generic [ref=e146]:
+          - generic [ref=e147]: تقنيات نحت الخصر وتنسيق القوام
+          - text: أجهزة معتمدة بأمان كامل ونتائج ملحوظة
+    - generic [ref=e149]:
+      - generic [ref=e150]:
+        - generic [ref=e151]: خدماتنا وعلاجاتنا التجميلية
+        - heading "علاجات تجميلية متكاملة بأحدث التقنيات" [level=2] [ref=e156]
+        - paragraph [ref=e157]: اختر من بين مجموعة من أرقى العلاجات المعتمدة SFDA للوجه، الشعر، الأسنان والليزر.
+      - generic [ref=e158]:
+        - generic [ref=e159]:
+          - button "جميع الخدمات" [ref=e160]
+          - button "الجلدية والتجميل" [ref=e161]
+          - button "إزالة الشعر بالليزر" [ref=e162]
+          - button "تجميل الأسنان" [ref=e163]
+          - button "نحت القوام والتنحيف" [ref=e164]
+          - button "العناية بالشعر" [ref=e165]
+        - textbox "تصفية الخدمات..." [ref=e170]
+      - generic [ref=e172]:
+        - generic [ref=e173]:
+          - generic [ref=e174]:
+            - img "هيدرافيسيال للتنظيف العميق والنضارة" [ref=e175]
+            - generic [ref=e177]: الجلدية والتجميل
+            - generic [ref=e178]: الأكثر طلباً 🔥
+            - generic [ref=e179]: 45 دقيقة
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - heading "هيدرافيسيال للتنظيف العميق والنضارة" [level=3] [ref=e186]
+              - paragraph [ref=e187]: تقنية تنظيف وبشرة متكاملة تدمج بين التنظيف العميق، التقشير المائي، وضخ السيرومات المغذية لاستعادة ألق ونضارة البشرة.
+              - generic [ref=e188]:
+                - generic [ref=e189]: تنظيف المسام من الرؤوس السوداء
+                - generic [ref=e193]: ترطيب مكثف بالسيرومات المغذية
+            - generic [ref=e197]:
+              - generic [ref=e198]:
+                - generic [ref=e199]:
+                  - generic [ref=e200]: 350 ر.س
+                  - generic [ref=e201]: 500 ر.س
+                - paragraph [ref=e202]: شامل الضريبة والكشفية
+              - generic [ref=e203]:
+                - button "تفاصيل الخدمة" [ref=e204]
+                - button "احجز الآن" [ref=e207]
+        - generic [ref=e211]:
+          - generic [ref=e212]:
+            - img "جلسة مورفيوس 8 لشد الوجه والرقبة" [ref=e213]
+            - generic [ref=e215]: الجلدية والتجميل
+            - generic [ref=e216]: الأكثر طلباً 🔥
+            - generic [ref=e217]: 60 دقيقة
+          - generic [ref=e222]:
+            - generic [ref=e223]:
+              - heading "جلسة مورفيوس 8 لشد الوجه والرقبة" [level=3] [ref=e224]
+              - paragraph [ref=e225]: أحدث تقنية تقشير وإبر دقيقة مدعومة بالطاقة الترددية لشد الجلد وتحفيز الكولاجين وتحسين مرونة البشرة.
+              - generic [ref=e226]:
+                - generic [ref=e227]: تحفيز إنتاج الكولاجين بالطبقات العميقة
+                - generic [ref=e231]: علاج التجاعيد وشد اللغلوغ
+            - generic [ref=e235]:
+              - generic [ref=e236]:
+                - generic [ref=e237]:
+                  - generic [ref=e238]: 1799 ر.س
+                  - generic [ref=e239]: 2400 ر.س
+                - paragraph [ref=e240]: شامل الضريبة والكشفية
+              - generic [ref=e241]:
+                - button "تفاصيل الخدمة" [ref=e242]
+                - button "احجز الآن" [ref=e245]
+        - generic [ref=e249]:
+          - generic [ref=e250]:
+            - img "حقن البوتوكس للوجه والتجاعيد" [ref=e251]
+            - generic [ref=e253]: الجلدية والتجميل
+            - generic [ref=e254]: 20 دقيقة
+          - generic [ref=e259]:
+            - generic [ref=e260]:
+              - heading "حقن البوتوكس للوجه والتجاعيد" [level=3] [ref=e261]
+              - paragraph [ref=e262]: إجراء آمن وسريع لعلاج خطوط الجبهة، حول العينين، وبين الحواجب للحصول على مظهر شبابي مشرق وطبيعي.
+              - generic [ref=e263]:
+                - generic [ref=e264]: مستحضرات بوتوكس معتمدة عالمياً (Allergan)
+                - generic [ref=e268]: نتائج تدوم من 4 إلى 6 أشهر
+            - generic [ref=e272]:
+              - generic [ref=e273]:
+                - generic [ref=e274]:
+                  - generic [ref=e275]: 850 ر.س
+                  - generic [ref=e276]: 1200 ر.س
+                - paragraph [ref=e277]: شامل الضريبة والكشفية
+              - generic [ref=e278]:
+                - button "تفاصيل الخدمة" [ref=e279]
+                - button "احجز الآن" [ref=e282]
+        - generic [ref=e286]:
+          - generic [ref=e287]:
+            - img "حقن الفيلر للشفايف والخدود" [ref=e288]
+            - generic [ref=e290]: الجلدية والتجميل
+            - generic [ref=e291]: الأكثر طلباً 🔥
+            - generic [ref=e292]: 30 دقيقة
+          - generic [ref=e297]:
+            - generic [ref=e298]:
+              - heading "حقن الفيلر للشفايف والخدود" [level=3] [ref=e299]
+              - paragraph [ref=e300]: تحديد وتعبئة الشفاه أو رسم الخدود وحجم الذقن باستخدام أفضل أنواع حمض الهيالورونيك السويسري.
+              - generic [ref=e301]:
+                - generic [ref=e302]: حمض هيالورونيك عالي النقاء والأمان
+                - generic [ref=e306]: تحديد ورسم احترافي متناسق مع ملامح الوجه
+            - generic [ref=e310]:
+              - generic [ref=e311]:
+                - generic [ref=e312]:
+                  - generic [ref=e313]: 1100 ر.س
+                  - generic [ref=e314]: 1500 ر.س
+                - paragraph [ref=e315]: شامل الضريبة والكشفية
+              - generic [ref=e316]:
+                - button "تفاصيل الخدمة" [ref=e317]
+                - button "احجز الآن" [ref=e320]
+        - generic [ref=e324]:
+          - generic [ref=e325]:
+            - img "حقن الإكزوسوم للنضارة والتجديد" [ref=e326]
+            - generic [ref=e328]: الجلدية والتجميل
+            - generic [ref=e329]: 45 دقيقة
+          - generic [ref=e334]:
+            - generic [ref=e335]:
+              - heading "حقن الإكزوسوم للنضارة والتجديد" [level=3] [ref=e336]
+              - paragraph [ref=e337]: ثورة في عالم نضارة البشرة تعتمد على الجسيمات النانوية الخلاعية لتسريع تجدد الخلايا وإعادة الحيوية.
+              - generic [ref=e338]:
+                - generic [ref=e339]: تركيز عالي جداً من عوامل النمو
+                - generic [ref=e343]: علاج التصبغات والبشرة المجهدة
+            - generic [ref=e347]:
+              - generic [ref=e348]:
+                - generic [ref=e349]:
+                  - generic [ref=e350]: 1400 ر.س
+                  - generic [ref=e351]: 1800 ر.س
+                - paragraph [ref=e352]: شامل الضريبة والكشفية
+              - generic [ref=e353]:
+                - button "تفاصيل الخدمة" [ref=e354]
+                - button "احجز الآن" [ref=e357]
+        - generic [ref=e361]:
+          - generic [ref=e362]:
+            - img "جلسة ليزر جسم كامل + الرتوش" [ref=e363]
+            - generic [ref=e365]: إزالة الشعر بالليزر
+            - generic [ref=e366]: الأكثر طلباً 🔥
+            - generic [ref=e367]: 60 دقيقة
+          - generic [ref=e372]:
+            - generic [ref=e373]:
+              - heading "جلسة ليزر جسم كامل + الرتوش" [level=3] [ref=e374]
+              - paragraph [ref=e375]: جلسة ليزر متكاملة لجميع مناطق الجسم باستخدام أحدث أجهزة كانديلا وجنتل ليس برو المزودة بالتبريد الديناميكي.
+              - generic [ref=e376]:
+                - generic [ref=e377]: أجهزة Candela GentleLase Pro الأصلية
+                - generic [ref=e381]: نظام تبريد عالي يضمن أقصى درجات الراحة
+            - generic [ref=e385]:
+              - generic [ref=e386]:
+                - generic [ref=e387]:
+                  - generic [ref=e388]: 599 ر.س
+                  - generic [ref=e389]: 900 ر.س
+                - paragraph [ref=e390]: شامل الضريبة والكشفية
+              - generic [ref=e391]:
+                - button "تفاصيل الخدمة" [ref=e392]
+                - button "احجز الآن" [ref=e395]
+        - generic [ref=e399]:
+          - generic [ref=e400]:
+            - img "باقة 4 جلسات ليزر جسم كامل" [ref=e401]
+            - generic [ref=e403]: إزالة الشعر بالليزر
+            - generic [ref=e404]: الأكثر طلباً 🔥
+            - generic [ref=e405]: 4 جلسات
+          - generic [ref=e410]:
+            - generic [ref=e411]:
+              - heading "باقة 4 جلسات ليزر جسم كامل" [level=3] [ref=e412]
+              - paragraph [ref=e413]: باقة التوفير الحصرية لجلسات إزالة الشعر بالليزر للجسم الكامل شاملة الرتوش لنتائج مستدامة ونعومة حريرية.
+              - generic [ref=e414]:
+                - generic [ref=e415]: توفير بأكثر من 35%
+                - generic [ref=e419]: جدولة مواعيد مرنة وحفظ الجلسات لمدة سنة
+            - generic [ref=e423]:
+              - generic [ref=e424]:
+                - generic [ref=e425]:
+                  - generic [ref=e426]: 1999 ر.س
+                  - generic [ref=e427]: 3200 ر.س
+                - paragraph [ref=e428]: شامل الضريبة والكشفية
+              - generic [ref=e429]:
+                - button "تفاصيل الخدمة" [ref=e430]
+                - button "احجز الآن" [ref=e433]
+        - generic [ref=e437]:
+          - generic [ref=e438]:
+            - img "جلسة ليزر المناطق المحددة (وجه + إبطين)" [ref=e439]
+            - generic [ref=e441]: إزالة الشعر بالليزر
+            - generic [ref=e442]: 25 دقيقة
+          - generic [ref=e447]:
+            - generic [ref=e448]:
+              - heading "جلسة ليزر المناطق المحددة (وجه + إبطين)" [level=3] [ref=e449]
+              - paragraph [ref=e450]: جلسة سريعة ومخصصة للوجه والمنطقة الحساسة أو الإبطين باستخدام تقنيات الليزر اللطيفة.
+              - generic [ref=e451]:
+                - generic [ref=e452]: سرعة وأمان عالي
+                - generic [ref=e456]: شاملة الرتوش المجانية
+            - generic [ref=e460]:
+              - generic [ref=e461]:
+                - generic [ref=e462]:
+                  - generic [ref=e463]: 249 ر.س
+                  - generic [ref=e464]: 400 ر.س
+                - paragraph [ref=e465]: شامل الضريبة والكشفية
+              - generic [ref=e466]:
+                - button "تفاصيل الخدمة" [ref=e467]
+                - button "احجز الآن" [ref=e470]
+        - generic [ref=e474]:
+          - generic [ref=e475]:
+            - img "ابتسامة هوليود الماسية (فينير / إيماكس)" [ref=e476]
+            - generic [ref=e478]: تجميل الأسنان
+            - generic [ref=e479]: الأكثر طلباً 🔥
+            - generic [ref=e480]: جلسات متعددة
+          - generic [ref=e485]:
+            - generic [ref=e486]:
+              - heading "ابتسامة هوليود الماسية (فينير / إيماكس)" [level=3] [ref=e487]
+              - paragraph [ref=e488]: تصميم ابتسامة رقمية ثلاثية الأبعاد وتركيب قشور الفينير أو الإيماكس الألمانية للحصول على ابتسامة متناسقة ومشرقة.
+              - generic [ref=e489]:
+                - generic [ref=e490]: تصميم ابتسامة ثلاثي الأبعاد مقدماً
+                - generic [ref=e494]: مواد إيماكس ألمانية عالية الصلابة والنقاء
+            - generic [ref=e498]:
+              - generic [ref=e499]:
+                - generic [ref=e500]:
+                  - generic [ref=e501]: 4999 ر.س
+                  - generic [ref=e502]: 7500 ر.س
+                - paragraph [ref=e503]: شامل الضريبة والكشفية
+              - generic [ref=e504]:
+                - button "تفاصيل الخدمة" [ref=e505]
+                - button "احجز الآن" [ref=e508]
+        - generic [ref=e512]:
+          - generic [ref=e513]:
+            - img "تبييض الأسنان بالليزر (Philips Zoom 4)" [ref=e514]
+            - generic [ref=e516]: تجميل الأسنان
+            - generic [ref=e517]: الأكثر طلباً 🔥
+            - generic [ref=e518]: 45 دقيقة
+          - generic [ref=e523]:
+            - generic [ref=e524]:
+              - heading "تبييض الأسنان بالليزر (Philips Zoom 4)" [level=3] [ref=e525]
+              - paragraph [ref=e526]: تفتيح لغة الأسنان حتى 8 درجات في جلسة واحدة مدتها 45 دقيقة بتقنية الزووم 4 الآمنة على المينا.
+              - generic [ref=e527]:
+                - generic [ref=e528]: تقنية فيليبس زووم 4 الأصلية
+                - generic [ref=e532]: حماية كاملة للثنائيات والمينا
+            - generic [ref=e536]:
+              - generic [ref=e537]:
+                - generic [ref=e538]:
+                  - generic [ref=e539]: 699 ر.س
+                  - generic [ref=e540]: 1200 ر.س
+                - paragraph [ref=e541]: شامل الضريبة والكشفية
+              - generic [ref=e542]:
+                - button "تفاصيل الخدمة" [ref=e543]
+                - button "احجز الآن" [ref=e546]
+        - generic [ref=e550]:
+          - generic [ref=e551]:
+            - img "نحت الجسم وتجميد الدهون (كول اسكلبتنج)" [ref=e552]
+            - generic [ref=e554]: نحت وتنسيق القوام
+            - generic [ref=e555]: 60 دقيقة
+          - generic [ref=e560]:
+            - generic [ref=e561]:
+              - heading "نحت الجسم وتجميد الدهون (كول اسكلبتنج)" [level=3] [ref=e562]
+              - paragraph [ref=e563]: التخلص من الدهون المستعصية في مناطق البطن، الأجناب، والظهر بدون جراحة عبر تقنية التبريد المستهدف.
+              - generic [ref=e564]:
+                - generic [ref=e565]: التخلص من 20-25% من خلايا الدهون بالجلسة
+                - generic [ref=e569]: إجراء غير جراحي بدون فترة توقف
+            - generic [ref=e573]:
+              - generic [ref=e574]:
+                - generic [ref=e575]:
+                  - generic [ref=e576]: 1200 ر.س
+                  - generic [ref=e577]: 1800 ر.س
+                - paragraph [ref=e578]: شامل الضريبة والكشفية
+              - generic [ref=e579]:
+                - button "تفاصيل الخدمة" [ref=e580]
+                - button "احجز الآن" [ref=e583]
+        - generic [ref=e587]:
+          - generic [ref=e588]:
+            - img "جلسات بلازما الشعر الكثيفة (PRP)" [ref=e589]
+            - generic [ref=e591]: العناية بالشعر وزراعته
+            - generic [ref=e592]: الأكثر طلباً 🔥
+            - generic [ref=e593]: 40 دقيقة
+          - generic [ref=e598]:
+            - generic [ref=e599]:
+              - heading "جلسات بلازما الشعر الكثيفة (PRP)" [level=3] [ref=e600]
+              - paragraph [ref=e601]: حقن صفائح البلازما الغنية بالنمو المستخلصة من دم المريض لتقوية البصيلات وإيقاف تساقط الشعر.
+              - generic [ref=e602]:
+                - generic [ref=e603]: استخلاص عالي التركيز مع أنبوب خاص
+                - generic [ref=e607]: حفز البصيلات الخاملة وزيادة الكثافة
+            - generic [ref=e611]:
+              - generic [ref=e612]:
+                - generic [ref=e613]:
+                  - generic [ref=e614]: 499 ر.س
+                  - generic [ref=e615]: 850 ر.س
+                - paragraph [ref=e616]: شامل الضريبة والكشفية
+              - generic [ref=e617]:
+                - button "تفاصيل الخدمة" [ref=e618]
+                - button "احجز الآن" [ref=e621]
+    - generic [ref=e626]:
+      - generic [ref=e627]:
+        - generic [ref=e628]: عروض وباقات الشهر الحصرية
+        - heading "وفر أكثر مع باقات الجمال والتوفير" [level=2] [ref=e633]
+        - paragraph [ref=e634]: تخفيضات استثنائية لفترة محدودة على أرقى خدمات الجلدية، الليزر وتبييض الأسنان.
+      - generic [ref=e636]:
+        - generic [ref=e637]:
+          - generic [ref=e638]: الأكثر طلباً 🔥
+          - generic [ref=e640]:
+            - 'img "عرض الموسم: ليزر جسم كامل + الرتوش" [ref=e641]'
+            - generic [ref=e643]: ينتهي العرض قريباً
+          - generic [ref=e648]:
+            - generic [ref=e649]:
+              - 'heading "عرض الموسم: ليزر جسم كامل + الرتوش" [level=3] [ref=e650]'
+              - paragraph [ref=e651]: أحصل على جلسة ليزر للجسم الكامل بأحدث أجهزة كانديلا مع جلسة الرتوش المجانية مع كشفية التقييم.
+              - generic [ref=e652]:
+                - generic [ref=e653]: جلسة جسم كامل بالليزر
+                - generic [ref=e657]: جلسة رتوش مجانية
+                - generic [ref=e661]: كشفية مجانية مع أخصائية الليزر
+            - generic [ref=e665]:
+              - generic [ref=e666]:
+                - generic [ref=e667]: 900 ر.س
+                - generic [ref=e668]: 599 ر.س
+              - button "احجز العرض" [ref=e669]
+        - generic [ref=e675]:
+          - generic [ref=e676]: توفير 40% ✨
+          - generic [ref=e678]:
+            - img "باقة النضارة الملكية (3 في 1)" [ref=e679]
+            - generic [ref=e681]: ينتهي العرض قريباً
+          - generic [ref=e686]:
+            - generic [ref=e687]:
+              - heading "باقة النضارة الملكية (3 في 1)" [level=3] [ref=e688]
+              - paragraph [ref=e689]: توليفة فاخرة تدمج بين تنظيف الهيدرافيسيال + جلسة حقن البلازما + تقشير أحماض الفواكه الخفيف.
+              - generic [ref=e690]:
+                - generic [ref=e691]: جلسة هيدرافيسيال عميقة
+                - generic [ref=e695]: جلسة بلازما النضارة للوجه
+                - generic [ref=e699]: ماسك التفتيح الفوري
+            - generic [ref=e703]:
+              - generic [ref=e704]:
+                - generic [ref=e705]: 1450 ر.س
+                - generic [ref=e706]: 899 ر.س
+              - button "احجز العرض" [ref=e707]
+        - generic [ref=e713]:
+          - generic [ref=e714]: عرض خاص 💎
+          - generic [ref=e716]:
+            - img "جلسة شد الوجه بمورفيوس 8 + إكزوسوم هدية" [ref=e717]
+            - generic [ref=e719]: ينتهي العرض قريباً
+          - generic [ref=e724]:
+            - generic [ref=e725]:
+              - heading "جلسة شد الوجه بمورفيوس 8 + إكزوسوم هدية" [level=3] [ref=e726]
+              - paragraph [ref=e727]: احصل على نتائج مضاعفة لشد البشرة وتحفيز الكولاجين مع جلسة الإكزوسوم التجديدية مجاناً.
+              - generic [ref=e728]:
+                - generic [ref=e729]: جلسة مورفيوس 8 للوجه والرقبة
+                - generic [ref=e733]: إكزوسوم تجديد الخلايا مجاناً
+                - generic [ref=e737]: تخدير موضعي شامل
+            - generic [ref=e741]:
+              - generic [ref=e742]:
+                - generic [ref=e743]: 2800 ر.س
+                - generic [ref=e744]: 1799 ر.س
+              - button "احجز العرض" [ref=e745]
+        - generic [ref=e751]:
+          - generic [ref=e752]: تبييض فورى 🦷
+          - generic [ref=e754]:
+            - img "عرض ابتسامة المشاهير بـ الزووم 4" [ref=e755]
+            - generic [ref=e757]: ينتهي العرض قريباً
+          - generic [ref=e762]:
+            - generic [ref=e763]:
+              - heading "عرض ابتسامة المشاهير بـ الزووم 4" [level=3] [ref=e764]
+              - paragraph [ref=e765]: تبييض الأسنان بتقنية Philips Zoom 4 مع تنظيف وتلميع الأسنان وإزالة التكلسات كاملة.
+              - generic [ref=e766]:
+                - generic [ref=e767]: جلسة تبييض بالزووم 4
+                - generic [ref=e771]: تنظيف الأسنان وإزالة الجير
+                - generic [ref=e775]: فحص شامل وتصوير أشعة
+            - generic [ref=e779]:
+              - generic [ref=e780]:
+                - generic [ref=e781]: 1300 ر.س
+                - generic [ref=e782]: 699 ر.س
+              - button "احجز العرض" [ref=e783]
+    - generic [ref=e790]:
+      - generic [ref=e791]:
+        - generic [ref=e792]: مستشار البشرة والجمال الذكي (Gemini AI)
+        - heading "استشارة ذكية مخصصة لمشاكل واهتمامات بشرتك" [level=2] [ref=e797]
+        - paragraph [ref=e798]: أدخلي اهتماماتك ونوع بشرتك واحصلي فوراً على توصيات وتقييم طبّي مخصص من عيادات تاليا.
+      - generic [ref=e799]:
+        - generic [ref=e800]:
+          - heading "حدد اهتمامات بشرتك:" [level=3] [ref=e801]
+          - generic [ref=e806]:
+            - generic [ref=e807]: "نوع البشرة:"
+            - generic [ref=e808]:
+              - button "عادية" [ref=e809]
+              - button "دهنية" [ref=e810]
+              - button "جافة" [ref=e811]
+              - button "مختلطة" [ref=e812]
+              - button "حساسة" [ref=e813]
+          - generic [ref=e814]:
+            - generic [ref=e815]: "مشاكل البشرة المراد تحسينها:"
+            - generic [ref=e816]:
+              - button "+ حب الشباب وآثاره" [ref=e817]
+              - button "✓ التصبغات والندبات" [ref=e818]
+              - button "+ تجاعيد الجبهة والعينين" [ref=e819]
+              - button "✓ البشرة المجهدة والباهتة" [ref=e820]
+              - button "+ اتساع المسام والرؤوس السوداء" [ref=e821]
+              - button "+ الهالات السوداء حول العين" [ref=e822]
+              - button "+ تساقط الشعر وضعف الكثافة" [ref=e823]
+              - button "+ الشعر الزائد بالجسم" [ref=e824]
+          - generic [ref=e825]:
+            - generic [ref=e826]: "استفسار إضافي أو وصف الحالة (اختياري):"
+            - 'textbox "مثلاً: أعاني من جفاف وشعور بالبهتان قبل موعد زفافي بشهرين..." [ref=e827]'
+          - button "الحصول على التوصية الذكية" [ref=e828]
+        - generic [ref=e839]:
+          - heading "بانتظار تحديد اهتمامات بشرتك" [level=4] [ref=e840]
+          - paragraph [ref=e841]: قومي باختيار مشاكل البشرة ونوعها على اليسار ثم اضغطي للحصول على التوصية المخصصة فوراً.
+    - generic [ref=e843]:
+      - generic [ref=e844]:
+        - generic [ref=e845]: النخبة الطبية والاستشاريون
+        - heading "كوادر طبية استشارية بأعلى الخبرات العالمية" [level=2] [ref=e851]
+        - paragraph [ref=e852]: نخبة من الأطباء والاستشاريين الحاصلين على البورد السعودي والأمريكي لتقديم أفضل رعاية وتجميل آمن.
+      - generic [ref=e854]:
+        - generic [ref=e855]:
+          - generic [ref=e856]:
+            - img "د. نورة العتيبي" [ref=e858]
+            - generic [ref=e863]:
+              - heading "د. نورة العتيبي" [level=3] [ref=e864]
+              - paragraph [ref=e865]: استشارية الأمراض الجلدية والتجميل والليزر
+              - paragraph [ref=e866]: الجلدية وحقن الفيلر والبوتوكس
+              - generic [ref=e867]:
+                - generic [ref=e870]: "4.9"
+                - generic [ref=e871]: (380 تقييم)
+            - generic [ref=e872]:
+              - generic [ref=e873]: خبرة أكثر من 14 سنوات
+              - paragraph [ref=e878]: حاصلة على البورد السعودي والدكتوراه في الأمراض الجلدية والتجميل. متخصصة في تقنيات الشد اللاحراحي ومورفيوس 8 ونضارة البشرة المركزة.
+          - button "حجز موعد مع الطبيب" [ref=e879]
+        - generic [ref=e883]:
+          - generic [ref=e884]:
+            - img "د. خالد الشمري" [ref=e886]
+            - generic [ref=e891]:
+              - heading "د. خالد الشمري" [level=3] [ref=e892]
+              - paragraph [ref=e893]: استشاري التجميل ونحت الجسم والجلدية
+              - paragraph [ref=e894]: نحت القوام والتقنيات الترددية
+              - generic [ref=e895]:
+                - generic [ref=e898]: "4.8"
+                - generic [ref=e899]: (290 تقييم)
+            - generic [ref=e900]:
+              - generic [ref=e901]: خبرة أكثر من 12 سنوات
+              - paragraph [ref=e906]: زميل الأكاديمية الأمريكية للتجميل. خبير في أحدث أجهزة نحت الجسم بدون جراحة وتحديد الفك والوجه بالبوتوكس والفيلر.
+          - button "حجز موعد مع الطبيب" [ref=e907]
+        - generic [ref=e911]:
+          - generic [ref=e912]:
+            - img "د. سارة الغامدي" [ref=e914]
+            - generic [ref=e919]:
+              - heading "د. سارة الغامدي" [level=3] [ref=e920]
+              - paragraph [ref=e921]: أخصائية أولى الجلدية وإزالة الشعر بالليزر
+              - paragraph [ref=e922]: علاجات الليزر وتقشير البشرة
+              - generic [ref=e923]:
+                - generic [ref=e926]: "4.9"
+                - generic [ref=e927]: (420 تقييم)
+            - generic [ref=e928]:
+              - generic [ref=e929]: خبرة أكثر من 9 سنوات
+              - paragraph [ref=e934]: خبرة طويلة في بروتوكولات إزالة الشعر بالليزر والعناية بالبشرة الحساسة وعلاج التصبغات والندبات.
+          - button "حجز موعد مع الطبيب" [ref=e935]
+        - generic [ref=e939]:
+          - generic [ref=e940]:
+            - img "د. فيصل الزهراني" [ref=e942]
+            - generic [ref=e947]:
+              - heading "د. فيصل الزهراني" [level=3] [ref=e948]
+              - paragraph [ref=e949]: استشاري جراحة وتجميل الأسنان
+              - paragraph [ref=e950]: ابتسامة هوليود وتصاميم الفينير
+              - generic [ref=e951]:
+                - generic [ref=e954]: "4.9"
+                - generic [ref=e955]: (310 تقييم)
+            - generic [ref=e956]:
+              - generic [ref=e957]: خبرة أكثر من 11 سنوات
+              - paragraph [ref=e962]: متخصص في تصميم الابتسامة الرقمية (DSD) والتركيبات الماسية الدقيقة، وله سجل حافل بابتسامات ناجحة للغاية.
+          - button "حجز موعد مع الطبيب" [ref=e963]
+    - generic [ref=e968]:
+      - generic [ref=e969]:
+        - generic [ref=e970]: معرض نتائج العلاج الحقيقية
+        - heading "شاهد نضارة وتحول النتائج (قبل وبعد)" [level=2] [ref=e975]
+        - paragraph [ref=e976]: نتائج حقيقية لمراجعينا بعد استخدام تقنيات عيادات تاليا في الجلدية، الفيلر، وتجميل الأسنان.
+      - generic [ref=e977]:
+        - button "علاج التصبغات والندبات وتقشير النضارة" [ref=e978]
+        - button "تحديد وتعبئة الشفاه بالفيلر الطبيعي" [ref=e979]
+        - button "ابتسامة هوليود الماسية (فينير إيماكس)" [ref=e980]
+      - generic [ref=e982]:
+        - generic [ref=e983]:
+          - img "بعد العلاج"
+          - generic:
+            - img "قبل العلاج"
+          - generic [ref=e984]: قبل الإجراء
+          - generic [ref=e985]: بعد الإجراء ✨
+          - generic: ↔
+          - slider [ref=e986]: "50"
+        - generic [ref=e987]:
+          - generic [ref=e988]: الجلدية والتجميل
+          - heading "علاج التصبغات والندبات وتقشير النضارة" [level=3] [ref=e989]
+          - paragraph [ref=e990]: نتيجة رائعة لبشرة صافية خالية من الآثار والتصبغات بعد 3 جلسات من تقشير النضارة والإكزوسوم.
+          - generic [ref=e991]:
+            - generic [ref=e992]: "عدد الجلسات المطلوبة:"
+            - generic [ref=e993]: 3 جلسات
+          - generic [ref=e994]: 💡 قومي بسحب الشريط لتصفح الفارق قبل وبعد الإجراء الطبي.
+    - generic [ref=e996]:
+      - generic [ref=e997]:
+        - generic [ref=e998]: فروعنا في المملكة
+        - heading "نسعد باستقبالكم في فروع عيادات تاليا" [level=2] [ref=e1003]
+        - paragraph [ref=e1004]: مواقع متميزة في الرياض، جدة، والخبر مجهزة بأحدث المرافق والتقنيات الطبية.
+      - generic [ref=e1006]:
+        - generic [ref=e1007]:
+          - generic [ref=e1008]:
+            - generic [ref=e1009]:
+              - img "فرع العليا - الرياض" [ref=e1010]
+              - generic [ref=e1011]: الرياض
+            - generic [ref=e1012]:
+              - heading "فرع العليا - الرياض" [level=3] [ref=e1013]
+              - generic [ref=e1014]: طريق الملك فهد، حي العليا، مقابل برج المملكة
+              - generic [ref=e1019]: "السبت - الخميس: 10:00 صباحاً - 10:00 مساءً"
+          - generic [ref=e1024]:
+            - link "اتصال بـ 0112345678" [ref=e1025] [cursor=pointer]:
+              - /url: tel:0112345678
+            - generic [ref=e1029]:
+              - link "واتساب" [ref=e1030] [cursor=pointer]:
+                - /url: https://wa.me/966501234567
+              - link "الموقع" [ref=e1034] [cursor=pointer]:
+                - /url: https://maps.google.com
+        - generic [ref=e1038]:
+          - generic [ref=e1039]:
+            - generic [ref=e1040]:
+              - img "فرع النخيل - الرياض" [ref=e1041]
+              - generic [ref=e1042]: الرياض
+            - generic [ref=e1043]:
+              - heading "فرع النخيل - الرياض" [level=3] [ref=e1044]
+              - generic [ref=e1045]: طريق التخصصي، حي النخيل مخرج 2
+              - generic [ref=e1050]: "السبت - الخميس: 10:00 صباحاً - 10:00 مساءً"
+          - generic [ref=e1055]:
+            - link "اتصال بـ 0118765432" [ref=e1056] [cursor=pointer]:
+              - /url: tel:0118765432
+            - generic [ref=e1060]:
+              - link "واتساب" [ref=e1061] [cursor=pointer]:
+                - /url: https://wa.me/966508765432
+              - link "الموقع" [ref=e1065] [cursor=pointer]:
+                - /url: https://maps.google.com
+        - generic [ref=e1069]:
+          - generic [ref=e1070]:
+            - generic [ref=e1071]:
+              - img "فرع الشاطئ - جدة" [ref=e1072]
+              - generic [ref=e1073]: جدة
+            - generic [ref=e1074]:
+              - heading "فرع الشاطئ - جدة" [level=3] [ref=e1075]
+              - generic [ref=e1076]: طريق الكورنيش، حي الشاطئ 2
+              - generic [ref=e1081]: "السبت - الخميس: 11:00 صباحاً - 11:00 مساءً"
+          - generic [ref=e1086]:
+            - link "اتصال بـ 0123456789" [ref=e1087] [cursor=pointer]:
+              - /url: tel:0123456789
+            - generic [ref=e1091]:
+              - link "واتساب" [ref=e1092] [cursor=pointer]:
+                - /url: https://wa.me/966503456789
+              - link "الموقع" [ref=e1096] [cursor=pointer]:
+                - /url: https://maps.google.com
+        - generic [ref=e1100]:
+          - generic [ref=e1101]:
+            - generic [ref=e1102]:
+              - img "فرع الحزام الذهبي - الخبر" [ref=e1103]
+              - generic [ref=e1104]: الخبر
+            - generic [ref=e1105]:
+              - heading "فرع الحزام الذهبي - الخبر" [level=3] [ref=e1106]
+              - generic [ref=e1107]: طريق الأمير تركي، حي الحزام الذهبي
+              - generic [ref=e1112]: "السبت - الخميس: 10:00 صباحاً - 10:00 مساءً"
+          - generic [ref=e1117]:
+            - link "اتصال بـ 0139876543" [ref=e1118] [cursor=pointer]:
+              - /url: tel:0139876543
+            - generic [ref=e1122]:
+              - link "واتساب" [ref=e1123] [cursor=pointer]:
+                - /url: https://wa.me/966509876543
+              - link "الموقع" [ref=e1127] [cursor=pointer]:
+                - /url: https://maps.google.com
+    - generic [ref=e1132]:
+      - generic [ref=e1133]:
+        - generic [ref=e1134]: آراء وتقييمات مراجعينا
+        - heading "قصص تجارب حقيقية وثقة عملاء عيادات تاليا" [level=2] [ref=e1139]
+        - paragraph [ref=e1140]: سعداء بنسبة رضا تتجاوز 99% من أكثر من 50,000 عميلة ومراجع في المملكة.
+      - generic [ref=e1142]:
+        - generic [ref=e1143]:
+          - paragraph [ref=e1159]: "\"تجربة فوق الممتازة في فرع العليا! التعامل أرقي ما يكون والبشرة بعد الهيدرافيسيال تجنن نضارة ونعومة لا توصف. شكر خاص للدكتورة نورة على رحابة الصدر.\""
+          - generic [ref=e1160]:
+            - generic [ref=e1161]:
+              - generic [ref=e1162]:
+                - heading "سارة العلي" [level=4] [ref=e1163]
+                - generic [ref=e1164]: مراجعة موثقة ✓
+              - generic [ref=e1165]: هيدرافيسيال وبلازما • د. نورة العتيبي
+            - generic [ref=e1166]: منذ يومين
+        - generic [ref=e1167]:
+          - paragraph [ref=e1183]: "\"عيادات تاليا الخيار الأول بالنسبة لي دائماً. أجهزة الليزر عندهم حديثة والتبريد ممتاز ما حسيت بأي ألم والجلسات سريعة جداً.\""
+          - generic [ref=e1184]:
+            - generic [ref=e1185]:
+              - generic [ref=e1186]:
+                - heading "ريما الحربي" [level=4] [ref=e1187]
+                - generic [ref=e1188]: مراجعة موثقة ✓
+              - generic [ref=e1189]: ليزر جسم كامل • د. سارة الغامدي
+            - generic [ref=e1190]: منذ أسبوع
+        - generic [ref=e1191]:
+          - paragraph [ref=e1207]: "\"سويت تبييض الأسنان بالزووم مع الدكتور فيصل، النتيجة خرافية وفرقت معي بوضوح من أول جلسة بدون أي حساسية بالأسنان.\""
+          - generic [ref=e1208]:
+            - generic [ref=e1209]:
+              - generic [ref=e1210]:
+                - heading "محمد الدوسري" [level=4] [ref=e1211]
+                - generic [ref=e1212]: مراجعة موثقة ✓
+              - generic [ref=e1213]: تبييض أسنان زووم 4 • د. فيصل الزهراني
+            - generic [ref=e1214]: منذ 3 أيام
+  - contentinfo [ref=e1215]:
+    - generic [ref=e1216]:
+      - generic [ref=e1217]:
+        - generic [ref=e1218]:
+          - generic [ref=e1219]: عيادات تاليا للتجميل
+          - paragraph [ref=e1226]: الوجهة الطبية التجميلية الرائدة في المملكة العربية السعودية للجلدية، إزالة الشعر بالليزر، تجميل الأسنان ونحت القوام بأعلى معايير الجودة والأمان.
+          - generic [ref=e1231]:
+            - generic [ref=e1232]: ترخيص وزارة الصحة (KSA)
+            - text: "رخيص مجمع طبي متخصص رقم: 140029318"
+        - generic [ref=e1233]:
+          - heading "روابط سريعة" [level=4] [ref=e1234]
+          - list [ref=e1235]:
+            - listitem [ref=e1236]:
+              - button "الخدمات والعلاجات" [ref=e1237]
+            - listitem [ref=e1238]:
+              - button "العروض الحصرية" [ref=e1239]
+            - listitem [ref=e1240]:
+              - button "الأطباء والخبراء" [ref=e1241]
+            - listitem [ref=e1242]:
+              - button "مستشار البشرة الذكي" [ref=e1243]
+            - listitem [ref=e1244]:
+              - button "نتائج قبل وبعد" [ref=e1245]
+        - generic [ref=e1246]:
+          - heading "الفروع والدعم" [level=4] [ref=e1247]
+          - list [ref=e1248]:
+            - listitem [ref=e1249]:
+              - generic [ref=e1253]: الرياض - العليا والنخيل
+            - listitem [ref=e1254]:
+              - generic [ref=e1258]: جدة - الكورنيش والشرقية
+            - listitem [ref=e1259]:
+              - generic [ref=e1262]: "الرقم الموحد: 0112345678"
+            - listitem [ref=e1263]:
+              - generic [ref=e1266]: "واتساب الحجوزات: 966501234567+"
+        - generic [ref=e1267]:
+          - heading "احجزي استشارتك الآن" [level=4] [ref=e1268]
+          - button "احجز موعدك أونلاين" [ref=e1269]
+          - generic [ref=e1270]:
+            - generic [ref=e1271]: "وسائل الدفع وتقسيط المشتريات المتاحة:"
+            - generic [ref=e1272]:
+              - generic [ref=e1273]: مدى MADA
+              - generic [ref=e1274]: Visa / Mastercard
+              - generic [ref=e1275]: Apple Pay
+              - generic [ref=e1276]: تابي Tabby
+              - generic [ref=e1277]: تمارا Tamara
+      - generic [ref=e1278]:
+        - paragraph [ref=e1279]: © 2026 عيادات تاليا للتجميل والجلدية (Talia Clinics). جميع الحقوق محفوظة.
+        - generic [ref=e1280]: صُنع بحب للجمال السعودي

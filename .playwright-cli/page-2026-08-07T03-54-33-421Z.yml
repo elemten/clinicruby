@@ -1,0 +1,309 @@
+- generic [ref=f11e3]:
+  - banner [ref=f11e4]:
+    - generic [ref=f11e5]:
+      - button "العودة للرئيسية" [ref=f11e6]:
+        - generic [ref=f11e7]: TALIA
+      - generic [ref=f11e8]:
+        - button "حجوزاتي" [ref=f11e9]:
+          - generic [ref=f11e13]: "1"
+        - button "Open menu" [ref=f11e14]
+  - main [ref=f11e16]:
+    - generic [ref=f11e17]:
+      - img "علاجات تمنح ملامحك نضارة طبيعية" [ref=f11e19]
+      - generic [ref=f11e24]:
+        - generic [ref=f11e25]: العناية بالبشرة والتجميل
+        - heading "علاجات تمنح ملامحك نضارة طبيعية" [level=1] [ref=f11e26]
+        - paragraph [ref=f11e27]: برامج علاجية متقدمة مصممة بعناية لتعزيز إشراقتك بثقة وأمان، على أيدي نخبة من الأطباء المتخصصين.
+        - generic [ref=f11e28]:
+          - button "احجزي موعدك" [ref=f11e29]
+          - button "اكتشفي العلاجات" [ref=f11e33]
+      - generic [ref=f11e38]:
+        - generic [ref=f11e39]:
+          - button "Previous slide" [ref=f11e40]
+          - button "Next slide" [ref=f11e43]
+        - generic "Hero slides" [ref=f11e46]:
+          - button "Go to slide 1" [ref=f11e47]
+          - button "Go to slide 2" [ref=f11e49]
+          - button "Go to slide 3" [ref=f11e51]
+    - generic [ref=f11e54]:
+      - generic [ref=f11e55]:
+        - generic [ref=f11e56]:
+          - generic [ref=f11e57]: خبرة متعددة التخصصات
+          - heading "عناية تبدأ بفهم احتياجك" [level=2] [ref=f11e58]
+        - paragraph [ref=f11e59]: نبدأ كل رحلة باستشارة هادئة، ثم نختار التقنية والطبيب والخطة التي تناسبك بعيداً عن الحلول الجاهزة.
+      - generic [ref=f11e60]:
+        - button "01 العناية بالبشرة بروتوكولات مدروسة للنضارة، التصبغات وتجديد ملمس البشرة." [ref=f11e62]:
+          - generic [ref=f11e63]: "01"
+          - generic [ref=f11e64]:
+            - heading "العناية بالبشرة" [level=3] [ref=f11e65]
+            - paragraph [ref=f11e66]: بروتوكولات مدروسة للنضارة، التصبغات وتجديد ملمس البشرة.
+        - button "02 الليزر تقنيات دقيقة مع أنظمة تبريد متقدمة لتجربة أكثر راحة." [ref=f11e70]:
+          - generic [ref=f11e71]: "02"
+          - generic [ref=f11e72]:
+            - heading "الليزر" [level=3] [ref=f11e73]
+            - paragraph [ref=f11e74]: تقنيات دقيقة مع أنظمة تبريد متقدمة لتجربة أكثر راحة.
+        - button "03 نحت القوام خطط علاج غير جراحية مصممة لتناسق طبيعي ونتائج محسوبة." [ref=f11e78]:
+          - generic [ref=f11e79]: "03"
+          - generic [ref=f11e80]:
+            - heading "نحت القوام" [level=3] [ref=f11e81]
+            - paragraph [ref=f11e82]: خطط علاج غير جراحية مصممة لتناسق طبيعي ونتائج محسوبة.
+    - generic [ref=f11e88]:
+      - generic [ref=f11e92]:
+        - blockquote [ref=f11e93]: “الجمال الطبيعي الحقيقي هو أن تبدو ملامحك أكثر راحة وإشراقاً، من دون أن تفقد هويتها.”
+        - paragraph [ref=f11e94]: فلسفة الرعاية في عيادات تاليا
+      - generic [ref=f11e95]:
+        - button "Quote 1" [ref=f11e96]
+        - button "Quote 2" [ref=f11e98]
+    - generic [ref=f11e101]:
+      - generic [ref=f11e102]:
+        - img "استشارة طبية في عيادات تاليا" [ref=f11e105]
+        - img "علاج نحت القوام" [ref=f11e107]
+      - generic [ref=f11e108]:
+        - generic [ref=f11e109]: عن عيادات تاليا
+        - heading "خبرة طبية تبرز جمالك الطبيعي" [level=2] [ref=f11e110]
+        - paragraph [ref=f11e111]: نجمع بين الخبرة الطبية والتقنيات الحديثة لنقدم لك عناية مخصصة تعزز جمالك الطبيعي بأعلى معايير الأمان والجودة.
+        - paragraph [ref=f11e112]: تبدأ رحلتك معنا باستشارة دقيقة وخطة واضحة، وتستمر بمتابعة قريبة ونتائج مدروسة تناسب ملامحك واحتياجاتك.
+        - button "احجزي استشارتك الطبية" [ref=f11e113]
+    - generic [ref=f11e118]:
+      - generic [ref=f11e119]:
+        - generic [ref=f11e120]: خدماتنا المختارة
+        - heading "علاجات مدروسة لاحتياجات مختلفة" [level=2] [ref=f11e121]
+        - paragraph [ref=f11e122]: اكتشفي مجموعة مختارة، أو افتحي دليل الخدمات الكامل للبحث والمقارنة والحجز.
+      - generic [ref=f11e123]:
+        - article [ref=f11e125]:
+          - button [ref=f11e126]:
+            - img "هيدرافيسيال للتنظيف العميق والنضارة" [ref=f11e127]
+          - generic [ref=f11e128]:
+            - text: الجلدية والتجميل
+            - heading "هيدرافيسيال للتنظيف العميق والنضارة" [level=3] [ref=f11e129]
+            - button "اكتشفي الخدمة" [ref=f11e130]
+        - article [ref=f11e135]:
+          - button [ref=f11e136]:
+            - img "جلسة مورفيوس 8 لشد الوجه والرقبة" [ref=f11e137]
+          - generic [ref=f11e138]:
+            - text: الجلدية والتجميل
+            - heading "جلسة مورفيوس 8 لشد الوجه والرقبة" [level=3] [ref=f11e139]
+            - button "اكتشفي الخدمة" [ref=f11e140]
+        - article [ref=f11e145]:
+          - button [ref=f11e146]:
+            - img "حقن البوتوكس للوجه والتجاعيد" [ref=f11e147]
+          - generic [ref=f11e148]:
+            - text: الجلدية والتجميل
+            - heading "حقن البوتوكس للوجه والتجاعيد" [level=3] [ref=f11e149]
+            - button "اكتشفي الخدمة" [ref=f11e150]
+        - article [ref=f11e155]:
+          - button [ref=f11e156]:
+            - img "حقن الفيلر للشفايف والخدود" [ref=f11e157]
+          - generic [ref=f11e158]:
+            - text: الجلدية والتجميل
+            - heading "حقن الفيلر للشفايف والخدود" [level=3] [ref=f11e159]
+            - button "اكتشفي الخدمة" [ref=f11e160]
+      - button "استعرضي جميع الخدمات" [ref=f11e165]
+    - generic [ref=f11e171]:
+      - generic [ref=f11e172]:
+        - generic [ref=f11e173]: عروض هذا الشهر
+        - heading "طقوس عناية مختارة لك" [level=2] [ref=f11e174]
+        - paragraph [ref=f11e175]: باقات محدودة تجمع العلاجات الأكثر طلباً ضمن خطة واضحة وسعر مدروس.
+      - generic [ref=f11e176]:
+        - 'img "عرض الموسم: ليزر جسم كامل + الرتوش" [ref=f11e178]'
+        - generic [ref=f11e179]:
+          - generic [ref=f11e180]: الأكثر طلباً 🔥
+          - 'heading "عرض الموسم: ليزر جسم كامل + الرتوش" [level=3] [ref=f11e181]'
+          - paragraph [ref=f11e182]: أحصل على جلسة ليزر للجسم الكامل بأحدث أجهزة كانديلا مع جلسة الرتوش المجانية مع كشفية التقييم.
+          - list [ref=f11e183]:
+            - listitem [ref=f11e184]: — جلسة جسم كامل بالليزر
+            - listitem [ref=f11e185]: — جلسة رتوش مجانية
+            - listitem [ref=f11e186]: — كشفية مجانية مع أخصائية الليزر
+          - generic [ref=f11e187]:
+            - generic [ref=f11e188]:
+              - generic [ref=f11e189]: ابتداءً من
+              - text: 599ر.س
+            - button "احجزي العرض" [ref=f11e190]
+      - generic [ref=f11e194]:
+        - button "باقة النضارة الملكية (3 في 1) توفير 40% ✨ باقة النضارة الملكية (3 في 1) 899 ر.س" [ref=f11e196]:
+          - img "باقة النضارة الملكية (3 في 1)" [ref=f11e198]
+          - generic [ref=f11e199]:
+            - generic [ref=f11e200]:
+              - text: توفير 40% ✨
+              - heading "باقة النضارة الملكية (3 في 1)" [level=3] [ref=f11e201]
+            - generic [ref=f11e202]: 899 ر.س
+        - button "جلسة شد الوجه بمورفيوس 8 + إكزوسوم هدية عرض خاص 💎 جلسة شد الوجه بمورفيوس 8 + إكزوسوم هدية 1799 ر.س" [ref=f11e207]:
+          - img "جلسة شد الوجه بمورفيوس 8 + إكزوسوم هدية" [ref=f11e209]
+          - generic [ref=f11e210]:
+            - generic [ref=f11e211]:
+              - text: عرض خاص 💎
+              - heading "جلسة شد الوجه بمورفيوس 8 + إكزوسوم هدية" [level=3] [ref=f11e212]
+            - generic [ref=f11e213]: 1799 ر.س
+        - button "عرض ابتسامة المشاهير بـ الزووم 4 تبييض فورى 🦷 عرض ابتسامة المشاهير بـ الزووم 4 699 ر.س" [ref=f11e218]:
+          - img "عرض ابتسامة المشاهير بـ الزووم 4" [ref=f11e220]
+          - generic [ref=f11e221]:
+            - generic [ref=f11e222]:
+              - text: تبييض فورى 🦷
+              - heading "عرض ابتسامة المشاهير بـ الزووم 4" [level=3] [ref=f11e223]
+            - generic [ref=f11e224]: 699 ر.س
+    - generic [ref=f11e229]:
+      - generic [ref=f11e230]:
+        - img "استشارة العناية بالبشرة" [ref=f11e234]
+        - generic [ref=f11e235]: مستشار البشرة الذكي
+        - heading "استشارة مخصصة لبشرتك" [level=2] [ref=f11e236]
+        - paragraph [ref=f11e237]: أجيبي عن أسئلة بسيطة لتحصلي على نقطة بداية أوضح قبل استشارتك الطبية.
+        - paragraph [ref=f11e238]: هذه توصية أولية وليست تشخيصاً طبياً. يحدد الطبيب الخطة المناسبة بعد الفحص.
+      - generic [ref=f11e240]:
+        - group "نوع بشرتك" [ref=f11e241]:
+          - generic [ref=f11e243]:
+            - button "عادية" [ref=f11e244]
+            - button "دهنية" [ref=f11e245]
+            - button "جافة" [ref=f11e246]
+            - button "مختلطة" [ref=f11e247]
+            - button "حساسة" [ref=f11e248]
+        - group "ما أبرز اهتماماتك؟" [ref=f11e249]:
+          - generic [ref=f11e251]:
+            - button "حب الشباب وآثاره" [ref=f11e252]
+            - button "التصبغات والندبات" [pressed] [ref=f11e253]
+            - button "تجاعيد الجبهة والعينين" [ref=f11e254]
+            - button "البشرة المجهدة والباهتة" [pressed] [ref=f11e255]
+            - button "اتساع المسام والرؤوس السوداء" [ref=f11e256]
+            - button "الهالات السوداء حول العين" [ref=f11e257]
+            - button "تساقط الشعر وضعف الكثافة" [ref=f11e258]
+            - button "الشعر الزائد بالجسم" [ref=f11e259]
+        - generic [ref=f11e260]:
+          - generic [ref=f11e261]: ملاحظات إضافية (اختياري)
+          - textbox "ملاحظات إضافية (اختياري)" [ref=f11e262]:
+            - /placeholder: أخبرينا عن روتينك الحالي أو أي منتجات تستخدمينها...
+        - button "احصلي على التوصية" [ref=f11e263]
+    - generic [ref=f11e270]:
+      - generic [ref=f11e271]:
+        - text: النخبة الطبية والاستشاريون
+        - heading "فريقنا الطبي" [level=2] [ref=f11e272]
+        - paragraph [ref=f11e273]: "خبرات متعددة يجمعها اهتمام واحد: رعاية دقيقة ونتيجة تناسبك."
+      - generic [ref=f11e274]:
+        - article [ref=f11e276]:
+          - img "د. نورة العتيبي" [ref=f11e278]
+          - generic [ref=f11e279]:
+            - heading "د. نورة العتيبي" [level=3] [ref=f11e280]
+            - paragraph [ref=f11e281]: استشارية الأمراض الجلدية والتجميل والليزر
+            - button "حجز موعد" [ref=f11e282]
+        - article [ref=f11e287]:
+          - img "د. خالد الشمري" [ref=f11e289]
+          - generic [ref=f11e290]:
+            - heading "د. خالد الشمري" [level=3] [ref=f11e291]
+            - paragraph [ref=f11e292]: استشاري التجميل ونحت الجسم والجلدية
+            - button "حجز موعد" [ref=f11e293]
+        - article [ref=f11e298]:
+          - img "د. سارة الغامدي" [ref=f11e300]
+          - generic [ref=f11e301]:
+            - heading "د. سارة الغامدي" [level=3] [ref=f11e302]
+            - paragraph [ref=f11e303]: أخصائية أولى الجلدية وإزالة الشعر بالليزر
+            - button "حجز موعد" [ref=f11e304]
+        - article [ref=f11e309]:
+          - img "د. فيصل الزهراني" [ref=f11e311]
+          - generic [ref=f11e312]:
+            - heading "د. فيصل الزهراني" [level=3] [ref=f11e313]
+            - paragraph [ref=f11e314]: استشاري جراحة وتجميل الأسنان
+            - button "حجز موعد" [ref=f11e315]
+    - generic [ref=f11e320]:
+      - generic [ref=f11e321]:
+        - generic [ref=f11e322]:
+          - generic [ref=f11e323]: نتائج حقيقية
+          - heading "قبل وبعد العلاج" [level=2] [ref=f11e324]
+        - paragraph [ref=f11e325]: نتائج موثقة لبرامج علاجية مخصصة. اسحبي الخط لمقارنة الصورتين مباشرة.
+      - generic [ref=f11e326]:
+        - button "علاج التصبغات والندبات وتقشير النضارة" [ref=f11e327]
+        - button "تحديد وتعبئة الشفاه بالفيلر الطبيعي" [ref=f11e328]
+        - button "ابتسامة هوليود الماسية (فينير إيماكس)" [ref=f11e329]
+      - generic [ref=f11e330]:
+        - generic [ref=f11e331]:
+          - 'img "بعد: علاج التصبغات والندبات وتقشير النضارة"'
+          - 'img "قبل: علاج التصبغات والندبات وتقشير النضارة"'
+          - generic [ref=f11e332]: قبل
+          - generic [ref=f11e333]: بعد
+          - generic: ↔
+          - slider "اسحبي للمقارنة بين قبل وبعد" [ref=f11e334]: "50"
+        - generic [ref=f11e335]:
+          - text: الجلدية والتجميل
+          - heading "علاج التصبغات والندبات وتقشير النضارة" [level=3] [ref=f11e336]
+          - paragraph [ref=f11e337]: نتيجة رائعة لبشرة صافية خالية من الآثار والتصبغات بعد 3 جلسات من تقشير النضارة والإكزوسوم.
+          - generic [ref=f11e339]:
+            - term [ref=f11e340]: عدد الجلسات
+            - definition [ref=f11e341]: 3 جلسات
+          - paragraph [ref=f11e342]: النتائج تختلف من شخص لآخر ويحدد الطبيب الخطة المناسبة بعد التقييم.
+    - generic [ref=f11e344]:
+      - generic [ref=f11e345]:
+        - img "فرع العليا - الرياض" [ref=f11e348]
+        - generic [ref=f11e349]:
+          - link "اتصال" [ref=f11e350] [cursor=pointer]:
+            - /url: tel:0112345678
+          - link "واتساب" [ref=f11e353] [cursor=pointer]:
+            - /url: https://wa.me/966501234567
+          - link "الاتجاهات" [ref=f11e356] [cursor=pointer]:
+            - /url: https://maps.google.com
+      - generic [ref=f11e359]:
+        - generic [ref=f11e360]: فروعنا في المملكة
+        - heading "فروع عيادات تاليا" [level=2] [ref=f11e361]
+        - generic [ref=f11e362]:
+          - 'button "فرع العليا - الرياض طريق الملك فهد، حي العليا، مقابل برج المملكة الرياض السبت - الخميس: 10:00 صباحاً - 10:00 مساءً" [ref=f11e363]':
+            - generic [ref=f11e364]:
+              - generic [ref=f11e369]:
+                - heading "فرع العليا - الرياض" [level=3] [ref=f11e370]
+                - paragraph [ref=f11e371]: طريق الملك فهد، حي العليا، مقابل برج المملكة
+              - generic [ref=f11e372]: الرياض
+            - paragraph [ref=f11e373]: "السبت - الخميس: 10:00 صباحاً - 10:00 مساءً"
+          - button "فرع النخيل - الرياض طريق التخصصي، حي النخيل مخرج 2 الرياض" [ref=f11e374]:
+            - generic [ref=f11e375]:
+              - generic [ref=f11e380]:
+                - heading "فرع النخيل - الرياض" [level=3] [ref=f11e381]
+                - paragraph [ref=f11e382]: طريق التخصصي، حي النخيل مخرج 2
+              - generic [ref=f11e383]: الرياض
+          - button "فرع الشاطئ - جدة طريق الكورنيش، حي الشاطئ 2 جدة" [ref=f11e384]:
+            - generic [ref=f11e385]:
+              - generic [ref=f11e390]:
+                - heading "فرع الشاطئ - جدة" [level=3] [ref=f11e391]
+                - paragraph [ref=f11e392]: طريق الكورنيش، حي الشاطئ 2
+              - generic [ref=f11e393]: جدة
+          - button "فرع الحزام الذهبي - الخبر طريق الأمير تركي، حي الحزام الذهبي الخبر" [ref=f11e394]:
+            - generic [ref=f11e395]:
+              - generic [ref=f11e400]:
+                - heading "فرع الحزام الذهبي - الخبر" [level=3] [ref=f11e401]
+                - paragraph [ref=f11e402]: طريق الأمير تركي، حي الحزام الذهبي
+              - generic [ref=f11e403]: الخبر
+    - generic [ref=f11e405]:
+      - generic [ref=f11e406]:
+        - text: تجارب مراجعينا
+        - heading "ثقة تُبنى بالتفاصيل" [level=2] [ref=f11e407]
+        - generic [ref=f11e408]:
+          - button "Review 1" [ref=f11e409]
+          - button "Review 2" [ref=f11e411]
+          - button "Review 3" [ref=f11e413]
+      - figure "سارة العلي—هيدرافيسيال وبلازما · د. نورة العتيبي" [ref=f11e419]:
+        - blockquote [ref=f11e431]: “تجربة فوق الممتازة في فرع العليا! التعامل أرقي ما يكون والبشرة بعد الهيدرافيسيال تجنن نضارة ونعومة لا توصف. شكر خاص للدكتورة نورة على رحابة الصدر.”
+        - generic [ref=f11e432]:
+          - strong [ref=f11e433]: سارة العلي
+          - text: —
+          - generic [ref=f11e434]: هيدرافيسيال وبلازما · د. نورة العتيبي
+  - contentinfo [ref=f11e435]:
+    - generic [ref=f11e436]:
+      - generic [ref=f11e437]:
+        - generic [ref=f11e438]:
+          - generic [ref=f11e439]: TALIA
+          - generic [ref=f11e440]: CLINICS
+          - paragraph [ref=f11e441]: رعاية طبية تجميلية متخصصة للجلدية، الليزر، الأسنان ونحت القوام ضمن تجربة هادئة وواضحة.
+          - generic [ref=f11e442]: مجمع طبي متخصص مرخص من وزارة الصحة
+        - navigation "Footer navigation" [ref=f11e447]:
+          - button "العلاجات" [ref=f11e448]
+          - button "العروض" [ref=f11e449]
+          - button "الفريق الطبي" [ref=f11e450]
+          - button "النتائج" [ref=f11e451]
+          - button "الفروع" [ref=f11e452]
+        - generic [ref=f11e453]:
+          - heading "تواصلي معنا" [level=3] [ref=f11e454]
+          - generic [ref=f11e455]:
+            - link "0112345678" [ref=f11e456] [cursor=pointer]:
+              - /url: tel:0112345678
+            - link "واتساب الحجوزات" [ref=f11e459] [cursor=pointer]:
+              - /url: https://wa.me/966501234567
+            - button "الرياض · جدة · الخبر" [ref=f11e462]
+          - button "احجزي موعدك" [ref=f11e466]
+      - generic [ref=f11e470]:
+        - paragraph [ref=f11e471]: © 2026 عيادات تاليا للتجميل والجلدية. جميع الحقوق محفوظة.
+        - paragraph [ref=f11e472]: ترخيص مجمع طبي متخصص رقم 140029318
+  - button "حجوزاتي (1)" [ref=f11e474]
